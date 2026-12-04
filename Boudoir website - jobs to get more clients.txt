@@ -124,6 +124,15 @@ Do in this order. All free. Use only photos from the green part of
   boudoir (only one of BBP/boudoir per site, BBP first). Bing Places copied both
   Google listings; another chat checked, that's fine.
   4. Yellow NZ (no boudoir studios on it)    yellow.co.nz/list-your-business
+     22 Nov: DONE for Belinda Bullock Photography (Photographers, suburb only)
+     and Digital Twin Imaging (Video Production & Distribution, address
+     hidden). Account name Belinda Bullock. Up to 8 working days to go live.
+     Boudoir NOT listed (BBP-first rule). Yellow sales may phone: free stays free.
+  APPLE 22 Nov: account APPROVED. BBP place claimed (existing Apple place, 47 Surf Rd
+     shown in full; category Event Photographer - Apple has no plain Photographer).
+     Brand 'In Review'. DTI place ADDED 22 Nov (47 Surf Rd shown - Belinda OK'd,
+     Video Production Company, Mon-Fri 9-5), In Review. Boudoir: LEFT OFF Apple
+     on purpose (full address would link it to BBP) - Belinda agreed.
   5. Hotfrog, Brownbook (10 min each, small value)
   Cylex: its rules ban adult content - only with "portrait" wording, no images.
   Skip: NZ Directory, Localist, Tupalo, Finda, Neighbourly (until Mar 2027),
@@ -150,3 +159,29 @@ DONE 22 NOVEMBER 2026: BING WEBMASTER TOOLS
   Auckland, no street address, 0274 326 504, no Bullock name. Publishing
   ETA 7-12 days. The same import also brought in Belinda Bullock Photography
   and Digital Twin Imaging (as on Google).
+
+ADDED 26 NOVEMBER 2026: SEARCH CHECK + WHAT COMPETITORS ARE ADVERTISING
+  Site check, all 20 live pages: titles, descriptions, one heading each,
+  canonical tags and search tags all fine. Nothing broken. Missing picture
+  descriptions are mostly icons (fine); a few real hero photos could get one.
+  Facebook ad library, NZ, "boudoir", active ads 26 Nov:
+   - Milk Intimates: 5 ads, started 18 + 24 Nov ("looking for 7 women",
+     "how many more years will you put yourself on hold").
+   - Jade Thorby: 8 ads, mostly started 19-22 Nov. "Win 1 of 15 boudoir
+     experiences" giveaway (a way to collect names and numbers).
+   - Bailey's Boudoir: 7 ads from 20 Nov, a free lingerie/body-type guide
+     download for Christmas.
+   - Verve Intimate: ads since 11 Nov, "Verve Intimate is coming to Auckland".
+  Not done yet, suggested 26 Nov: post the Week 3 Christmas voucher Google post
+  now (before Verve's 12 Dec deadline); "text me" contact option; couples and
+  mature boudoir pages; client stories (with permission); think about a
+  pay-in-instalments option (Verve takes Afterpay). No paid ads (settled).
+  DECIDED 26 Nov: NO "text me" option (her gut: spam and time-wasters). NO
+  Afterpay or instalments (fee + complication; clients don't struggle to pay).
+  Do not re-offer either.
+  26 Nov: couples page BUILT LOCALLY, not live (/couples-boudoir-auckland/).
+  Same prices, any couple, "intimate, not explicit", "examples coming soon",
+  no stand-in photos. She is booking models for real couples photos.
+  Rank question 26 Nov: "1st" was from her own Chrome. Search Console, all of
+  NZ, 28 days: "boudoir photography auckland" average position 2.4 (97 shown,
+  12 clicks); "boudoir photography" 10.5 (327 shown, 7 clicks).
